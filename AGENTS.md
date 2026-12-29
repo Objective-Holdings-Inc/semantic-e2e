@@ -8,7 +8,7 @@ Read and implement [`.agents/plan.md`](.agents/plan.md). That file is the spec. 
 
 ## Settled, do not reopen
 
-- Install path is `npx skills add JohnGalt1717/semantic-e2e`. `install` is an alias of `add`.
+- Install path is `npx skills add Objective-Holdings-Inc/semantic-e2e`. `install` is an alias of `add`.
 - Core skill names no driver. Heads are separate skills named `semantic-e2e-head-*`.
 - Head config lives in the consumer repo at `.semantic-e2e/`, not in this pack.
 - A step names its head. Missing head, missing capability, or silent fallback is a failed run.

@@ -8,7 +8,7 @@ Do not reopen a settled decision. If a file fact contradicts this plan, stop and
 
 ## Settled decisions
 
-- Package is a multi-skill repo. Install with `npx skills add JohnGalt1717/semantic-e2e`. `install` is an alias of `add`.
+- Package is a multi-skill repo. Install with `npx skills add Objective-Holdings-Inc/semantic-e2e`. `install` is an alias of `add`.
 - Skills land in the consumer's agent skill dirs (project `.agents/skills/` by default). This repo does not vendor consumer config.
 - Three kinds of thing:
   - `semantic-e2e` core skill: schema, record, replay, chain, impact, refusals. Names no tool.
@@ -142,8 +142,8 @@ Acceptance: on a fixture repo with `marionette_flutter` and an Android `CAMERA` 
 
 ## Phase 4 — docs and install check
 
-- [ ] README install block matches `npx skills add JohnGalt1717/semantic-e2e` and lists the skills a stranger should pick: core, setup, one canvas head.
-- [ ] `npx skills add JohnGalt1717/semantic-e2e --list` shows the seven skills (core, setup, five heads).
+- [ ] README install block matches `npx skills add Objective-Holdings-Inc/semantic-e2e` and lists the skills a stranger should pick: core, setup, one canvas head.
+- [ ] `npx skills add Objective-Holdings-Inc/semantic-e2e --list` shows the seven skills (core, setup, five heads).
   Acceptance: that list command exits 0. Do not publish to a skills index until this passes.
 
 ## Explicitly later
